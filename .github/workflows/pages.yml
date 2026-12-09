@@ -1,7 +1,7 @@
-name: Publish SeuDente
+name: Publish Corte e Navalha
 on:
   workflow_run:
-    workflows: ["SeuDente browser checks"]
+    workflows: ["Corte e Navalha browser checks"]
     types: [completed]
     branches: [main]
   workflow_dispatch:

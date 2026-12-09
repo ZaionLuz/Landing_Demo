@@ -1,4 +1,4 @@
-name: SeuDente browser checks
+name: Corte e Navalha browser checks
 on: [push, workflow_dispatch]
 permissions:
   contents: read
@@ -16,7 +16,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: seudente-browser-review
+          name: browser-review
           path: |
             test-results/
             playwright-report/
