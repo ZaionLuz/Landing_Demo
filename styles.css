@@ -4,7 +4,7 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--sans);transition:background .4s,color .4s}
 a{color:inherit}img{max-width:100%;display:block}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;margin:0;text-wrap:balance}
 em{font-style:italic;color:var(--accent)}
 .shell{width:min(1200px,100% - 2.5rem);margin-inline:auto}
 .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--accent);color:var(--on-accent);padding:.5rem 1rem}
@@ -38,7 +38,7 @@ nav{display:flex;gap:2rem}nav a{text-decoration:none;font-weight:500;color:var(-
 @keyframes roll{to{transform:translateX(-50%)}}
 /* sections */
 .section{padding-block:6rem}
-.section-head{display:grid;grid-template-columns:1fr 1.4fr;gap:1rem 2rem;align-items:end;margin-bottom:3rem}
+.section-head{display:grid;grid-template-columns:1.5fr 1fr;gap:1rem 2rem;align-items:end;margin-bottom:3rem}
 .section-head .eyebrow{grid-column:1/-1}.section-head h2{font-size:clamp(2.4rem,5vw,4.2rem)}.section-head p{color:var(--muted);justify-self:end}
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:0 3rem}
 .service{display:grid;grid-template-columns:1fr auto auto;gap:1.2rem;align-items:center;padding:1.6rem 0;border-bottom:1px solid var(--line)}
@@ -50,7 +50,7 @@ nav{display:flex;gap:2rem}nav a{text-decoration:none;font-weight:500;color:var(-
 .avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font:700 1.4rem var(--serif);color:var(--on-accent);background:linear-gradient(135deg,var(--accent),var(--accent-2));margin-bottom:1.2rem}
 .barber h3{font-size:1.35rem}.role{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:.4rem 0}.barber p:last-child{color:var(--muted);margin:0}
 .quote{background:var(--surface);border-block:1px solid var(--line);padding:6rem 0;text-align:center}
-.quote p{font:500 clamp(2rem,5vw,3.8rem)/1.1 var(--serif);margin:1rem 0 0}
+.quote p{font:500 clamp(2rem,5vw,3.8rem)/1.1 var(--serif);margin:1rem auto 0;max-width:20ch;text-wrap:balance}
 .booking{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
 .booking h2{font-size:clamp(2.6rem,6vw,4.8rem);margin:1rem 0}.booking p{color:var(--muted)}
 form{display:grid;gap:.6rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:2rem}
