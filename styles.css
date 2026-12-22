@@ -236,4 +236,5 @@ dialog[open]{animation:open-dialog .4s var(--cut)}
  *,*::before,*::after{transition:none!important;animation:none!important}
  ::view-transition-new(root){animation:none}
  html{scroll-behavior:auto}
+ .marquee-track{width:100%;min-width:max-content;justify-content:space-evenly}.marquee-track>:last-child{display:none}
 }

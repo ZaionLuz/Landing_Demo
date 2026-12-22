@@ -42,6 +42,12 @@ test('stamp marks the simulated booking and leaves when the choice changes',asyn
   await expect(page.locator('#stamp')).toBeHidden();
 });
 
+test('the strip is balanced when motion is reduced',async({page})=>{
+  await page.setViewportSize({width:1440,height:900});
+  const [left,right]=await page.evaluate(()=>{const words=[...document.querySelectorAll('.marquee-track span')].map(word=>word.getBoundingClientRect());return [words[0].left,innerWidth-words.at(-1).right];});
+  expect(left).toBeGreaterThan(0);expect(Math.abs(left-right)).toBeLessThan(80);
+});
+
 test.describe('with motion on',()=>{
   test.use({reducedMotion:'no-preference',contextOptions:{reducedMotion:'no-preference'}});
   test('every animation ends with the content in place',async({page})=>{
